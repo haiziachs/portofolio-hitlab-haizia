@@ -115,3 +115,24 @@ body.dark th,
 body.dark td {
   border-color: #444;
 }
+body.dark .kartu {
+  background-color: #1e1e1e;
+  color: #fff;
+  border-color: #444;
+}
+
+body.dark .kartu a {
+  color: #8ab4f8;
+}
+
+body.dark #skill {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+body.dark table,
+body.dark th,
+body.dark td {
+  background-color: #2a2a2a;
+  color: #fff;
+}
