@@ -94,3 +94,24 @@ button:hover {
         flex-direction: column;
     }
 }
+body.dark {
+  background-color: #111;
+  color: #fff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body.dark section,
+body.dark .proyek-card,
+body.dark table,
+body.dark th,
+body.dark td {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+body.dark th,
+body.dark td {
+  border-color: #444;
+}
